@@ -1,0 +1,6 @@
+﻿Self-hosted web fonts for chewvy.shop/portfolio (subset woff2 files as served by Google Fonts).
+
+- Nunito (variable 200-1000) - Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+- Noto Sans Thai (variable 100-900) - Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)
+
+Both are licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
